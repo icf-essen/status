@@ -1,7 +1,7 @@
 url: https://grafana.icf-essen.de/healthz
 status: down
 code: 530
-responseTime: 52
-lastUpdated: 2026-11-30T04:05:24.218Z
+responseTime: 33
+lastUpdated: 2026-12-01T11:40:30.118Z
 startTime: 2026-10-30T11:06:50.631Z
 generator: Upptime <https://github.com/upptime/upptime>
