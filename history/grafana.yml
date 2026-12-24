@@ -1,7 +1,7 @@
 url: https://grafana.icf-essen.de/healthz
 status: up
 code: 200
-responseTime: 544
-lastUpdated: 2026-12-23T03:12:54.219Z
+responseTime: 548
+lastUpdated: 2026-12-24T03:05:57.513Z
 startTime: 2026-10-30T11:06:50.631Z
 generator: Upptime <https://github.com/upptime/upptime>
